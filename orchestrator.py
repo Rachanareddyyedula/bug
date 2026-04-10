@@ -51,14 +51,13 @@ def parse_fix_sections(fix_text):
 
 
 def run_bug_system():
-    print("\n🚀 BUG SYSTEM STARTED\n")
+    print("\nBUG SYSTEM STARTED\n")
 
     report, logs = load_data()
 
-    print("\n📄 BUG REPORT:\n", report)
-    print("\n📜 LOGS:\n", logs)
+    print("\nBUG REPORT:\n", report)
+    print("\nLOGS:\n", logs)
 
-    # ✅ Handoff prints added
     print("\n[Orchestrator] → Triage Agent")
     triage = triage_agent(report)
 
