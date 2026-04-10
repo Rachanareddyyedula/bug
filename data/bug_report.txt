@@ -1,0 +1,17 @@
+Title: Payment failure
+
+Severity: High  
+Scope: Affects all users attempting checkout  
+
+Expected: Payment should process successfully  
+Actual: App crashes during payment  
+
+Reproduction Steps:
+1. Add item to cart
+2. Proceed to checkout
+3. Click "Pay Now"
+
+Environment: Python 3.10  
+Frequency: Intermittent but increasing
+
+OS: macOS

@@ -1,0 +1,19 @@
+INFO: Starting app
+DEBUG: Loading configuration file
+INFO: Connecting to database
+WARNING: Cache miss for user session
+INFO: API request received /checkout
+DEBUG: Validating request headers
+
+ERROR: TypeError at payment.py line 10
+Traceback: NoneType is not subscriptable
+
+INFO: Retrying request
+DEBUG: Payment gateway timeout retry logic triggered
+INFO: Health check passed
+WARNING: Slow response detected in analytics module
+
+ERROR: Payment failed again
+
+INFO: Background job completed
+DEBUG: Cleanup task executed
